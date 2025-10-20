@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.756" y1="7.636" x2="0.41" y2="7.093" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#f89f20"/>
+      <stop offset="0.25" stop-color="#f79a20"/>
+      <stop offset="0.533" stop-color="#f68d20"/>
+      <stop offset="0.62" stop-color="#f58720"/>
+      <stop offset="0.723" stop-color="#f48120"/>
+      <stop offset="1" stop-color="#f37521"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.702" y1="7.629" x2="0.195" y2="6.639" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#f58720"/>
+      <stop offset="0.359" stop-color="#e16f27"/>
+      <stop offset="0.703" stop-color="#d4602c"/>
+      <stop offset="0.982" stop-color="#d05b2e"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_19547" data-name="Group 19547" transform="translate(-224.44 -212.94)">
+    <ellipse id="XMLID_415_" cx="20" cy="20" rx="20" ry="20" transform="translate(224.44 212.94)" fill="url(#linear-gradient)"/>
+    <ellipse id="XMLID_414_" cx="20" cy="20" rx="20" ry="20" transform="translate(224.44 212.94)" opacity="0.65" fill="url(#linear-gradient-2)"/>
+  </g>
+</svg>
